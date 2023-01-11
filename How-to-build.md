@@ -1,7 +1,3 @@
-Welcome to the QtMeshEditor wiki!
-
-## How to build
-
 ### Download and Install Qt: (version: 5.15.2 or Qt6)
 	http://qt-project.org/downloads
 
